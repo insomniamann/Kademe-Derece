@@ -1,0 +1,28 @@
+KADEME DERECE — ANDROID APK KURULUM VE DERLEME REHBERİ
+======================================================
+
+Bu paket, Android telefonunuza doğrudan kurabileceğiniz "Kademe Derece" APK uygulamasının
+tam kaynak kodunu (main.py), APK paketleme ayarlarını (buildozer.spec) ve tek tıkla
+bulutta .apk dosyası üreten otomatik derleme dosyasını içerir.
+
+YÖNTEM A — ÜCRETSİZ BULUTTA TEK TIKLA .APK DOSYASI ALMA (EN KOLAY YOL)
+----------------------------------------------------------------------
+1. Ücretsiz bir GitHub hesabı açın ve "KademeDerece" adında yeni bir depo (repository) oluşturun.
+2. Bu ZIP içindeki tüm dosyaları (.github klasörü dahil) bu depoya yükleyin.
+3. GitHub'da üstteki "Actions" sekmesine tıklayın ve "Build Android APK (Kademe Derece)"
+   iş akışını seçip "Run workflow" düğmesine basın.
+4. İşlem bittiğinde sayfanın altındaki "KademeDerece-Android-APK" bağlantısına tıklayarak
+   hazır .apk dosyasını telefonunuza indirin ve kurun.
+
+YÖNTEM B — KENDİ BİLGİSAYARINIZDA (WSL2 / LINUX) .APK DERLEME
+-------------------------------------------------------------
+1. Terminalde paketin bulunduğu klasöre geçin.
+2. "pip install buildozer cython" komutunu çalıştırın.
+3. "buildozer android debug" komutunu çalıştırın; tamamlandığında "bin/" klasörü içinde
+   doğrudan telefonunuza atıp kurabileceğiniz .apk dosyası oluşacaktır.
+
+TELEFONA KURULUM
+----------------
+- Oluşan .apk dosyasını Android telefonunuza gönderin ve üzerine dokunun.
+- Android "Bilinmeyen kaynaklardan uygulama yüklemeye izin ver" uyarısı verirse onaylayın.
+- Kurulum tamamlandığında uygulama çekmecesinde "Kademe Derece" simgesi oluşacaktır.
